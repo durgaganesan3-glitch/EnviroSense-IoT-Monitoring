@@ -2,9 +2,13 @@
 
 ### Smart IoT Environmental Monitoring & Data Analytics System
 
-\<p align="center">   \<strong>Turning Sensor Data into Environmental Insights.\</strong> \</p>
+<p align="center">
+  <strong>Turning Sensor Data into Environmental Insights.</strong>
+</p>
 
-\<p align="center">   Python • MQTT • Pandas • SQLite • Streamlit • Plotly \</p>
+<p align="center">
+  Python • MQTT • Pandas • SQLite • Streamlit • Plotly
+</p>
 
 ---
 
@@ -12,7 +16,7 @@
 
 **EnviroSense** is a Python-based IoT Environmental Monitoring and Data Analytics System designed to collect, process, store and visualize environmental sensor readings.
 
-The system monitors temperature and humidity values using simulated sensor data, transfers readings through MQTT communication, processes the incoming data using Python and Pandas, and stores the results in an SQLite database.
+The system monitors temperature and humidity values using simulated sensor data, transfers readings through MQTT communication, processes incoming data using Python and Pandas, and stores the results in an SQLite database.
 
 An interactive Streamlit dashboard presents sensor readings, historical trends and environmental analytics.
 
@@ -60,16 +64,16 @@ An interactive Streamlit dashboard presents sensor readings, historical trends a
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose                          |
-| ---------- | -------------------------------- |
-| Python     | Core programming and processing  |
-| Paho MQTT  | MQTT communication               |
-| MQTT       | Sensor data transmission         |
-| JSON       | Data exchange format             |
-| Pandas     | Data cleaning and transformation |
-| SQLite     | Database storage                 |
-| Streamlit  | Interactive dashboard            |
-| Plotly     | Interactive charts and gauges    |
+| Technology | Purpose |
+|---|---|
+| Python | Core programming and processing |
+| Paho MQTT | MQTT communication |
+| MQTT | Sensor data transmission |
+| JSON | Data exchange format |
+| Pandas | Data cleaning and transformation |
+| SQLite | Database storage |
+| Streamlit | Interactive dashboard |
+| Plotly | Interactive charts and gauges |
 
 ## 📂 Project Structure
 
@@ -174,11 +178,11 @@ To demonstrate how IoT communication, Python-based ETL processing, database mana
 
 ---
 
-\<p align="center">
-&#x20; \<strong>ENVIROSENSE\</strong>\<br/>
-&#x20; Smart Monitoring. Meaningful Insights.
-\</p>
+<p align="center">
+  <strong>ENVIROSENSE</strong><br>
+  <em>Smart Monitoring. Meaningful Insights.</em>
+</p>
 
-\<p align="center">
-&#x20; Built with ❤️ using Python
-\</p>
+<p align="center">
+  Built with ❤️ using Python
+</p>
